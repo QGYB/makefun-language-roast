@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-const LINE = 'Go rejects YYYY-MM-DD and makes you format every date by re-describing one Monday afternoon in January 2006, apparently the last time it was happy.';
+const LINE = 'PowerShell spells greater-than as -gt, because `>` was busy overwriting a file called 5.';
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
 mkdirSync(outDir, { recursive: true });
