@@ -10,4 +10,6 @@ Character count: 120
 
 ## Why this line works
 
-In Python, `(42)` is an integer and `(42,)` is a one-item tuple. The comma does the binding, so the parentheses get cast as witnesses.
+In Python, `(42)` is just the integer `42` wrapped in grouping parentheses. Add a trailing comma and `(42,)` becomes a one-item tuple. The comma creates the tuple, and the parentheses only group the expression. You can see the same rule without parentheses in an assignment like `item = 42,`.
+
+The joke lands because every Python dev has been bitten by a missing trailing comma, and casting the parentheses as legal witnesses turns a dry syntax gotcha into a courtroom scene.
