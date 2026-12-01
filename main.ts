@@ -1,7 +1,7 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-const roast = 'SQL puts SELECT before FROM, so even at its own restaurant you have to order before you get a table.';
+const roast = "Python's one-item tuple needs a trailing comma. The parentheses showed up to the signing but legally count as witnesses.";
 const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
 mkdirSync(outputDir, { recursive: true });
