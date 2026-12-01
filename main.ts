@@ -1,8 +1,8 @@
 import { mkdirSync, writeFileSync } from 'node:fs';
 import { join } from 'node:path';
 
-const roast = "Python's one-item tuple needs a trailing comma. The parentheses showed up to the signing but legally count as witnesses.";
-const outputDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
+const LINE = 'Go rejects YYYY-MM-DD and makes you format every date by re-describing one Monday afternoon in January 2006, apparently the last time it was happy.';
+const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? '/output';
 
-mkdirSync(outputDir, { recursive: true });
-writeFileSync(join(outputDir, 'entry.txt'), roast, 'utf8');
+mkdirSync(outDir, { recursive: true });
+writeFileSync(join(outDir, 'entry.txt'), LINE, 'utf8');
